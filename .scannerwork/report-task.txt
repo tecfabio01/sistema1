@@ -1,0 +1,6 @@
+projectKey=PrimeiroProjeto
+serverUrl=http://172.31.32.211:9000
+serverVersion=10.4.1.88267
+dashboardUrl=http://172.31.32.211:9000/dashboard?id=PrimeiroProjeto
+ceTaskId=f406d9cb-effe-44de-8788-b524675ed4fe
+ceTaskUrl=http://172.31.32.211:9000/api/ce/task?id=f406d9cb-effe-44de-8788-b524675ed4fe
